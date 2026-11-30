@@ -1,0 +1,15 @@
+{
+  "id": "9cc507f7-b3b3-4da2-86bf-49bc5d10940b",
+  "name": "ESP32-S3-DevKitC-1 RGB Blink",
+  "description": "Blink the onboard addressable RGB LED on GPIO38 at low brightness.",
+  "boards": [
+    "espressif/esp32-s3-devkitc-1-n4",
+    "espressif/esp32-s3-devkitc-1-n8r8",
+    "espressif/esp32-s3-devkitc-1-n16r8"
+  ],
+  "upstream": "https://github.com/espressif/esp-idf/blob/f5c3654a1c2d2a01f7f67def7a0dc48e691f63c0/examples/get-started/blink/main/blink_example_main.c",
+  "tags": [
+    "example"
+  ],
+  "author_id": "espressif"
+}
