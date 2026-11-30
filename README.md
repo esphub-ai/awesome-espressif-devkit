@@ -22,3 +22,7 @@ EspHub projects and firmware examples for Espressif DevKit series.
 | `esp32-s3-devkitc-1-rgb-blink` | ESP32-S3-DevKitC-1 RGB Blink | `espressif/esp32-s3-devkitc-1-n4`, `espressif/esp32-s3-devkitc-1-n8r8`, `espressif/esp32-s3-devkitc-1-n16r8` |
 | `esp32-c3-devkit-rgb-blink` | ESP32-C3 DevKit RGB Blink | `espressif/esp32-c3-devkitm-1`, `espressif/esp32-c3-devkitc-02` |
 | `esp32-c6-devkit-rgb-blink` | ESP32-C6 DevKit RGB Blink | `espressif/esp32-c6-devkitm-1`, `espressif/esp32-c6-devkitc-1` |
+
+## Return to EspHub Bootloader
+
+For an in-app **Return to EspHub Bootloader** action, include `eh_agent.h` and call `eh_enter_bootloader()` after `eh_agent_start()` succeeds. The device restarts on success. If the call returns an error, report it in the application.
