@@ -1,7 +1,7 @@
 {
   "id": "f9e95fce-c658-4848-81ab-aa2a413b8d5c",
   "name": "ESP32-C6 DevKit RGB Blink",
-  "description": "Blink the onboard addressable RGB LED on GPIO8 at low brightness.",
+  "description": "EspHub adaptation for Espressif ESP32-C6-DevKitM-1 and Espressif ESP32-C6-DevKitC-1 based on espressif/esp-idf blink example (commit f5c3654a). Blink the onboard addressable RGB LED on GPIO8 at low brightness.",
   "boards": [
     "espressif/esp32-c6-devkitm-1",
     "espressif/esp32-c6-devkitc-1"
