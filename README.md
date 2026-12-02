@@ -18,10 +18,6 @@ EspHub projects and firmware examples for Espressif DevKit series.
 
 | Slug | Name | Boards |
 | --- | --- | --- |
-| `esp32-devkitc-chip-info` | ESP32-DevKitC-32E Chip Info | `espressif/esp32-devkitc-32e-4mb`, `espressif/esp32-devkitc-32e-8mb` |
-| `esp32-s3-devkitc-1-rgb-blink` | ESP32-S3-DevKitC-1 RGB Blink | `espressif/esp32-s3-devkitc-1-n4`, `espressif/esp32-s3-devkitc-1-n8r8`, `espressif/esp32-s3-devkitc-1-n16r8` |
-| `esp32-c3-devkit-rgb-blink` | ESP32-C3 DevKit RGB Blink | `espressif/esp32-c3-devkitm-1`, `espressif/esp32-c3-devkitc-02` |
-| `esp32-c6-devkit-rgb-blink` | ESP32-C6 DevKit RGB Blink | `espressif/esp32-c6-devkitm-1`, `espressif/esp32-c6-devkitc-1` |
 
 ## Return to EspHub Bootloader
 
